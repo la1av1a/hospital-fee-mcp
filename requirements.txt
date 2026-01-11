@@ -1,0 +1,6 @@
+fastmcp
+requests
+httpx
+playwright
+pytest
+pytest-asyncio

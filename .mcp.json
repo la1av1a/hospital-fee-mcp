@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "hospital-fee": {
+      "type": "stdio",
+      "command": "venv/bin/python",
+      "args": [
+        "hospital_fee_mcp.py"
+      ],
+      "env": {}
+    },
+    "playwright": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "@executeautomation/playwright-mcp-server"
+      ],
+      "env": {}
+    }
+  }
+}
