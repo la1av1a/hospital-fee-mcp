@@ -22,7 +22,7 @@
 
 1. 저장소 클론:
 ```bash
-git clone https://github.com/yourusername/hospital-fee-mcp.git
+git clone https://github.com/la1av1a/hospital-fee-mcp.git
 cd hospital-fee-mcp
 ```
 
